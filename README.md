@@ -16,7 +16,7 @@
 <a href="https://linkedin.com/in/sadaru-nandatissa-066130344/">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-<a href="https://sadarunandatissa.github.io/portfolio-/">
+<a target="_blank" href="https://sadarunandatissa.github.io/portfolio-/">
 <img src="https://img.shields.io/badge/Portfolio-Explore-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 
